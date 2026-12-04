@@ -36,3 +36,10 @@ class PortfolioNavigationTests(unittest.TestCase):
         for post in ['3n24caf3iak25','3n2azgtu67c2z']:
             self.assertIn('href="https://bsky.app/profile/joyjitchat.bsky.social/post/'+post+'"',home)
         self.assertIn('href="#latest-events"',home)
+
+    def test_enterprise_event_photos_form_one_feature(self):
+        home=(ROOT/'index.html').read_text()
+        for name in ['genesis-procurement-adoption','genesis-procurement-team']:
+            self.assertEqual(home.count('src="assets/images/'+name+'.jpg"'),1)
+        self.assertIn('id="genesis-procurement"',home)
+        self.assertIn('3n3cjq4ldlk2d',home)

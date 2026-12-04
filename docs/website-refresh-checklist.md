@@ -44,3 +44,11 @@ For every requested update:
    actual live release when authorised, as in this ongoing website task.
 
 This is a workflow triggered by update requests, not an automatic scheduled job.
+
+
+The December 2026 enterprise go-live feature is selected through
+`enterprise_moment` in spotlight.json. Keep its lead and supporting photographs
+as one story in the Work section. Preserve the links between supporting research
+repositories and their `publication_title`, so companion data stays beside the
+paper during later refreshes. Treat a go-live event and evaluated financial
+benefits as separate claims unless new measured savings evidence is supplied.

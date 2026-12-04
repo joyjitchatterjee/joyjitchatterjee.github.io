@@ -254,6 +254,10 @@
         {
           "title": "Apple Podcasts",
           "url": "https://podcasts.apple.com/us/podcast/low-to-grow/id1812329018?i=1000735933177"
+        },
+        {
+          "title": "Read the leadership recap",
+          "url": "https://lowtogrowpodcast.substack.com/p/why-being-quiet-might-be-your-secret"
         }
       ]
     },
@@ -448,6 +452,14 @@
     }
   },
   "repositories": [
+    {
+      "title": "PowerLine KG & Corpus",
+      "summary": "A power-line maintenance knowledge graph and image-description resources, with human annotations and template-generated descriptions explicitly distinguished. Companion resources for GLOW at ISWC 2026.",
+      "tags": "Knowledge graphs / Inspection / Annotation provenance",
+      "url": "https://github.com/joyjitchatterjee/PowerLine-KG-Corpus",
+      "source": "powerline-corpus-20261204",
+      "publication_title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance"
+    },
     {
       "title": "XAI4Wind",
       "summary": "A domain knowledge graph and supporting resources for explainable decisions in wind turbine operations and maintenance.",

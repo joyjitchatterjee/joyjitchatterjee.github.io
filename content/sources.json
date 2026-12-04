@@ -553,5 +553,45 @@
     "url": "https://doi.org/10.1093/pubmed/fdad028",
     "accessed": "2026-11-14",
     "notes": "Journal of Public Health (2023), Jan Gresil Kahambing, University of Macau. The discussion quotes the title of Chatterjee and Dethlefs’s Patterns paper (reference 2) when considering conversational AI and safeguards. A scholarly discussion, not evidence of clinical adoption."
+  },
+  {
+    "id": "genesis-go-live-20261127",
+    "label": "Genesis Procurement go-live in Slough and Amsterdam",
+    "kind": "public web",
+    "url": "https://bsky.app/profile/joyjitchat.bsky.social/post/3n3cjq4ldlk2d",
+    "accessed": "2026-12-04",
+    "notes": "Own post, 27 November 2026. Full text and all five original gallery images inspected. LinkedIn public profile activity corroborates go-live, end-user engagement and cross-functional teams. Does not quantify realised savings or establish sole ownership."
+  },
+  {
+    "id": "linkedin-genesis-20261204",
+    "label": "Public LinkedIn activity: Genesis Procurement go-live",
+    "kind": "public web",
+    "url": "https://uk.linkedin.com/in/joyjitchatterjee",
+    "accessed": "2026-12-04",
+    "notes": "Full accessible activity text retrieved via public search, 4 December 2026. Describes procurement end users, business vision and execution roadmap; Procurement CoE, IT&D Supply, EPAM and BCG collaboration. Direct profile open returned an older cached snapshot; no authenticated feed available."
+  },
+  {
+    "id": "powerline-corpus-20261204",
+    "label": "PowerLine KG and Corpus companion research release",
+    "kind": "public web",
+    "url": "https://github.com/joyjitchatterjee/PowerLine-KG-Corpus",
+    "accessed": "2026-12-04",
+    "notes": "Public README inspected 4 December 2026. 85 human annotations and a separate 255-record mixed-provenance companion, with 255 unique InsPLAD images. Companion has 70 human-labelled and 185 template-generated descriptions. Graph CC BY 4.0; corpus CC BY-NC 3.0; utilities MIT. No new publication or production deployment claimed."
+  },
+  {
+    "id": "low-to-grow-recap-2026",
+    "label": "Low to Grow: Why Being Quiet Might Be Your Secret Superpower",
+    "kind": "public web",
+    "url": "https://lowtogrowpodcast.substack.com/p/why-being-quiet-might-be-your-secret",
+    "accessed": "2026-12-04",
+    "notes": "Article dated 22 June 2026. Full publisher recap read, including reflective leadership, listening, innovation and intentional communication. Added alongside the existing podcast, not as a new interview."
+  },
+  {
+    "id": "research-impact-patterns-editorial",
+    "label": "Patterns editor-in-chief editorial on AI authorship",
+    "kind": "public web",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10140602/",
+    "accessed": "2026-12-04",
+    "notes": "Andrew L. Hufton, No artificial intelligence authors, for now, 14 April 2023, DOI 10.1016/j.patter.2023.100731. The exploring its capabilities hyperlink points to S2666-3899(22)00323-3, the Chatterjee/Dethlefs paper. PII and authors cross-checked against PubMed 36699746. Editorial engagement, not evidence that the paper caused publisher policy."
   }
 ]

@@ -18,7 +18,7 @@ def load_spotlight(profile):
     for group in ['awards', 'forums', 'community']:
         for ref in data[group]: profile_record(profile, ref)
     media_ids = {x['id'] for x in json.loads((ROOT/'content/media.json').read_text())}
-    for ref in data['awards'] + data['community'] + data.get('recognition_photos', []):
+    for ref in data['awards'] + data['community'] + data.get('recognition_photos', []) + ([data['enterprise_moment']] if data.get('enterprise_moment') else []):
         for key in ['media_id', 'supporting_media_id']:
             if key in ref and ref[key] not in media_ids:
                 raise ValueError('Unknown spotlight media')
@@ -81,3 +81,12 @@ def render_recent(data, media):
         cards+=f'<figure class="recent-event photo-{e(id)}">{image_link(m, "View full photograph ↗")}<figcaption><p class="eyebrow">{e(m["date"])}</p><h3>{e(m["title"])}</h3><p>{e(m["caption"])}</p><a class="text-link" href="{e(m["source_url"])}">Read the full post & see its photographs ↗</a></figcaption></figure>'
     layout = ' single-event' if len(data.get('recent_media', [])) == 1 else ''
     return '<div class="latest-events" id="latest-events"><h3>Recent events, in pictures.</h3><div class="recent-event-grid'+layout+'">'+cards+'</div></div>'
+
+
+def render_enterprise_moment(data, media):
+    ref = data.get('enterprise_moment')
+    if not ref:
+        return ''
+    lead = media[ref['media_id']]
+    supporting = media[ref['supporting_media_id']]
+    return f'''<figure class="enterprise-moment" id="genesis-procurement"><div class="enterprise-moment-photos">{image_link(lead, 'View collaboration photograph')}{image_link(supporting, 'View team photograph')}</div><figcaption><p class="eyebrow">November 2026 · Slough & Amsterdam</p><h3>From product vision<br>to procurement go-live.</h3><p>{e(lead['caption'])}</p><p>Working across business and technology teams to bring useful AI into everyday decisions, with people’s expertise at the centre.</p><a class="text-link" href="{e(lead['source_url'])}">Read the full post & see all five photographs</a></figcaption></figure>'''
