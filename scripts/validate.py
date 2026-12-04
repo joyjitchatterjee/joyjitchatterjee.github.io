@@ -129,6 +129,8 @@ def validate_showcase(showcase,profile):
             for x in item.values():walk(x)
     walk(showcase)
     if len(set(ids))!=len(ids):raise ValueError('Duplicate showcase IDs')
+    for resource in showcase['repositories']:
+        if resource.get('publication_title'):profile_record(profile,{'section':'publications','title':resource['publication_title']})
     for title in showcase['featured_publications']:profile_record(profile,{'section':'publications','title':title})
     for title in showcase['featured_certifications']:profile_record(profile,{'section':'certifications','title':title})
     return showcase

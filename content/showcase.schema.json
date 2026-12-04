@@ -364,6 +364,10 @@
           },
           "source": {
             "type": "string"
+          },
+          "publication_title": {
+            "type": "string",
+            "maxLength": 1000
           }
         },
         "required": [

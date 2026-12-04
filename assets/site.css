@@ -170,3 +170,15 @@
 /* One event, one feature: a lead portrait with its supporting photograph. */
 .recognition-photo-story{grid-column:1/-1;background:var(--pale);margin:0}.recognition-photo-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:3px}.recognition-photo-story .evidence-image{height:370px;background:#182b25}.recognition-photo-story figcaption{padding:26px 30px;max-width:800px}.recognition-photo-story figcaption>p:not(.eyebrow){font-size:14px}.recognition-photo-story .text-link{font-size:13px}.recent-event-grid.single-event{grid-template-columns:1fr}.single-event .recent-event{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.single-event figcaption{padding:32px}
 @media(max-width:650px){.recognition-photo-pair{grid-template-columns:1fr}.recognition-photo-story .evidence-image{height:330px}.recognition-photo-story .evidence-image:nth-child(2){height:215px}.recognition-photo-story figcaption{padding:23px}.single-event .recent-event{grid-template-columns:1fr}.single-event figcaption{padding:23px}}
+
+/* Enterprise adoption: one shared story with complementary original photographs. */
+.enterprise-moment{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--pale);margin:28px 0;overflow:hidden}
+.enterprise-moment-photos{display:grid;grid-template-columns:1fr 1fr;gap:3px;align-self:start}
+.enterprise-moment .evidence-image{height:auto;min-width:0;background:#182b25}
+.enterprise-moment .evidence-image img{width:100%;height:auto;display:block;object-fit:contain}
+.enterprise-moment figcaption{padding:26px}
+.enterprise-moment h3{font:30px/1.15 var(--serif);margin:12px 0 18px}
+.enterprise-moment figcaption>p:not(.eyebrow){font-size:16px;margin-bottom:14px}
+.enterprise-moment .text-link{font-size:14px}
+@media(max-width:1000px){.enterprise-moment{grid-template-columns:1fr}.enterprise-moment-photos{grid-template-columns:1.2fr 1fr}}
+@media(max-width:600px){.enterprise-moment-photos{grid-template-columns:1fr}.enterprise-moment figcaption{padding:23px}.enterprise-moment h3{font-size:28px}}

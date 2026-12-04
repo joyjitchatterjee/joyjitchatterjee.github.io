@@ -397,5 +397,33 @@
     "source_image_url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4igrfuud3yloo55kfk2dzevx/bafkreifg6vat4v7iryxnmz7iowufmvuldqzflhop4lwytaylc6kfuh2ufe",
     "accessed": "2026-11-14",
     "gallery": false
+  },
+  {
+    "id": "genesis-procurement-adoption",
+    "title": "AI in the hands of procurement teams",
+    "caption": "At Reckitt in Slough and Amsterdam for the Genesis Procurement go-live, connecting AI with procurement expertise, commercial judgement and end-user needs.",
+    "date": "Nov 2026",
+    "image": "assets/images/genesis-procurement-adoption.jpg",
+    "alt": "Joyjit Chatterjee working alongside a procurement colleague at a laptop during the Genesis Procurement go-live week.",
+    "width": 1600,
+    "height": 1200,
+    "source_url": "https://bsky.app/profile/joyjitchat.bsky.social/post/3n3cjq4ldlk2d",
+    "source_image_url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4igrfuud3yloo55kfk2dzevx/bafkreic5smqtgvcuwkb3lu2lmrhio5dj2igamjry4qybkp4at3aamfuygu",
+    "accessed": "2026-12-04",
+    "gallery": false
+  },
+  {
+    "id": "genesis-procurement-team",
+    "title": "Genesis Procurement go-live team",
+    "caption": "At Reckitt in Slough and Amsterdam for the Genesis Procurement go-live, connecting AI with procurement expertise, commercial judgement and end-user needs.",
+    "date": "Nov 2026",
+    "image": "assets/images/genesis-procurement-team.jpg",
+    "alt": "Joyjit Chatterjee and colleagues gathered between Genesis Supply banners during the go-live week.",
+    "width": 1600,
+    "height": 1200,
+    "source_url": "https://bsky.app/profile/joyjitchat.bsky.social/post/3n3cjq4ldlk2d",
+    "source_image_url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4igrfuud3yloo55kfk2dzevx/bafkreiewkne5obzsfaz253pea2lryocadqqxaocenmgch65drdzdhvno2i",
+    "accessed": "2026-12-04",
+    "gallery": false
   }
 ]

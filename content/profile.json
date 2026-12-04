@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-14",
+  "updated": "2026-12-04",
   "name": "Dr. Joyjit Chatterjee",
   "role": "Lead Data Scientist at EPAM Systems",
   "location": "United Kingdom",
@@ -106,6 +106,15 @@
             "Python, Retool, Postman, pgAdmin and APIs for end-to-end AI/ML and GenAI solutions."
           ],
           "source": "cv-full-2026"
+        },
+        {
+          "heading": "Genesis Procurement go-live, November 2026",
+          "points": [
+            "Joined Reckitt teams in Slough and Amsterdam for the Genesis Procurement go-live, bringing AI decision support into the hands of procurement professionals.",
+            "Engaged with end users applying category expertise, supplier knowledge and commercial judgement to AI-supported insights and strategies.",
+            "The public account recognises collaboration across Procurement CoE, IT&D Supply, EPAM and BCG, from the initial product-development phase to go-live."
+          ],
+          "source": "linkedin-genesis-20261204"
         }
       ]
     },
@@ -447,6 +456,15 @@
             "Presented as a talk at the GLOW workshop at ISWC 2026, Bari."
           ],
           "source": "cv-full-2026"
+        },
+        {
+          "heading": "Open knowledge graph and annotation resources",
+          "points": [
+            "Released companion knowledge-graph and image-description resources for power-line inspection research, with explicit human and template provenance.",
+            "The human-annotation corpus contains 85 image descriptions, recommended maintenance actions and annotator notes. A separate companion covers 255 images with 70 human-labelled and 185 template-generated descriptions.",
+            "These overlapping collections cover 255 unique InsPLAD images. The release supplies reusable data and knowledge, not model predictions, evaluation splits or simulation outputs."
+          ],
+          "source": "powerline-corpus-20261204"
         }
       ]
     },
@@ -2256,6 +2274,14 @@
       "id": "press",
       "title": "Press & media",
       "items": [
+        {
+          "title": "Why Being Quiet Might Be Your Secret Superpower",
+          "organization": "Low to Grow",
+          "date": "22 Jun 2026",
+          "summary": "A companion article to the Low to Grow interview explores reflective leadership, careful listening and deliberate communication in AI and innovation.",
+          "source": "low-to-grow-recap-2026",
+          "details": []
+        },
         {
           "title": "Forbes 30 Under 30 Europe 2022",
           "organization": "",

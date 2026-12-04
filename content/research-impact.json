@@ -105,6 +105,20 @@
       "publication_title": "This new conversational AI model can be your friend, philosopher, and guide, and even your worst enemy",
       "source": "research-impact-public-health",
       "verified_on": "2026-11-14"
+    },
+    {
+      "id": "patterns-editorial",
+      "organization": "Patterns · Cell Press",
+      "context": "Editorial · 2023",
+      "category": "Responsible AI & publishing",
+      "title": "In the debate on AI authorship",
+      "summary": "A Patterns editor-in-chief editorial links to our conversational AI paper when discussing ChatGPT’s capabilities and the responsibilities of authors using AI.",
+      "source_title": "No artificial intelligence authors, for now",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10140602/",
+      "evidence": "Andrew L. Hufton’s April 2023 editorial links directly to our paper while surveying published perspectives on conversational AI. The surrounding discussion addresses authorship, accountability and transparency. This documents editorial engagement with our work, rather than a claim that it determined publisher policy.",
+      "publication_title": "This new conversational AI model can be your friend, philosopher, and guide, and even your worst enemy",
+      "source": "research-impact-patterns-editorial",
+      "verified_on": "2026-12-04"
     }
   ]
 }

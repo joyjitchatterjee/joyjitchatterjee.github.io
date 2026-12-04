@@ -34,6 +34,9 @@ def pubs(items,downloads=(),access=()):
         if item['title'] in files:links+=f'<a class="publication-pdf" href="{e(files[item["title"]])}">Read PDF ↗</a> '
         if item['title'] not in files and item['title'] in fulltext and fulltext[item['title']]['url']!=item['url']:
             links+=f'<a class="publication-pdf" href="{e(fulltext[item["title"]]["url"])}">Open full text ↗</a> '
+        for resource in read('content/showcase.json')['repositories']:
+            if resource.get('publication_title') == item['title']:
+                links+=f'<a class="publication-pdf" href="{e(resource["url"])}">Companion data &amp; knowledge graph</a> '
         if item['url']:links+=f'<a href="{e(item["url"])}">{publication_label(item)} ↗</a>'
         rendered.append(f'<article class="publication" data-kind="{e(item["type"])}"><p class="eyebrow">{e(item["type"])} · {e(item["date"])}</p><h3>{e(item["title"])}</h3><p>{e(item["venue"])}</p><p class="authors">{e(item["authors"])}</p><div class="publication-links">{links}</div>{render_details(item)}</article>')
     return ''.join(rendered)
