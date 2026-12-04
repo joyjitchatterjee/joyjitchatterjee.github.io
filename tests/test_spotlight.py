@@ -51,3 +51,9 @@ class EvidenceReferenceTests(unittest.TestCase):
         showcase['cases'][0]['download_id'] = 'removed-paper'
         with self.assertRaisesRegex(ValueError, 'Unknown showcase download'):
             validate_showcase(showcase, self.profile)
+
+    def test_companion_dataset_reference_must_resolve(self):
+        showcase = json.loads((ROOT/'content/showcase.json').read_text())
+        showcase['repositories'][0]['publication_title'] = 'Removed paper'
+        with self.assertRaisesRegex(ValueError, 'Missing or ambiguous'):
+            validate_showcase(showcase, self.profile)

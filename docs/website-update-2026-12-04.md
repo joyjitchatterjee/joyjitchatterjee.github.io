@@ -80,7 +80,7 @@ thumbnails. No new paper PDF was added; existing audited downloads are preserved
 
 - Deterministic build of three portfolio pages and three compatibility routes.
 - Local paths, anchors, headings, image alternatives, safe URLs and no em dashes.
-- 42 Python tests and 13 JavaScript tests passed; git diff whitespace check passed.
+- 43 Python tests and 13 JavaScript tests passed; git diff whitespace check passed.
 - Added a regression check that each Genesis photograph appears once on the
   homepage, protecting the single shared event presentation.
 - Connected UI inventory returned no apps or browsers. Browser desktop/mobile
