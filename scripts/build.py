@@ -26,14 +26,17 @@ def publication_label(item):
     if item['source']=='glow-programme':return 'View workshop programme'
     return {'video':'Watch video','book':'View book'}.get(item['type'],'Read publication')
 def pubs(items,downloads=(),access=()):
-    fulltext={x["publication_title"]:x for x in access}
     files={x['publication_title']:x['file'] for x in downloads}
     rendered=[]
     for item in items:
         links=''
         if item['title'] in files:links+=f'<a class="publication-pdf" href="{e(files[item["title"]])}">Read PDF ↗</a> '
-        if item['title'] not in files and item['title'] in fulltext and fulltext[item['title']]['url']!=item['url']:
-            links+=f'<a class="publication-pdf" href="{e(fulltext[item["title"]]["url"])}">Open full text ↗</a> '
+        for external in access:
+            if external['publication_title'] != item['title'] or external['url'] == item['url']:
+                continue
+            if external['label'] == 'Open full text' and item['title'] in files:
+                continue
+            links+=f'<a class="publication-pdf" href="{e(external["url"])}">{e(external["label"])} ↗</a> '
         for resource in read('content/showcase.json')['repositories']:
             if resource.get('publication_title') == item['title']:
                 links+=f'<a class="publication-pdf" href="{e(resource["url"])}">Companion data &amp; knowledge graph</a> '

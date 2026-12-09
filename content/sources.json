@@ -208,6 +208,20 @@
     "accessed": "2026-11-01"
   },
   {
+    "id": "glow-ceur-proceedings",
+    "kind": "public web",
+    "label": "GLOW 2026 published paper, CEUR Workshop Proceedings Vol. 4313",
+    "url": "https://ceur-ws.org/Vol-4313/glow-paper6.pdf",
+    "accessed": "2026-12-09"
+  },
+  {
+    "id": "glow-arxiv",
+    "kind": "public web",
+    "label": "GLOW 2026 paper, arXiv:2612.11766",
+    "url": "https://arxiv.org/abs/2612.11766",
+    "accessed": "2026-12-09"
+  },
+  {
     "id": "user-procurement-evaluation-2026",
     "kind": "user clarification",
     "label": "User reported contributing to a GenAI negotiation intelligence platform for a global consumer goods company and confirmed savings potential equivalent to 2% of annual procurement spend was demonstrated in evaluation, not realised savings.",
