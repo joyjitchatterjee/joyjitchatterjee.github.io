@@ -1,5 +1,17 @@
 [
   {
+    "publication_title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+    "url": "https://ceur-ws.org/Vol-4313/glow-paper6.pdf",
+    "label": "Published proceedings (CEUR Vol. 4313, 2026)",
+    "source": "glow-ceur-proceedings"
+  },
+  {
+    "publication_title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+    "url": "https://arxiv.org/abs/2612.11766",
+    "label": "arXiv:2612.11766",
+    "source": "glow-arxiv"
+  },
+  {
     "publication_title": "Laying the foundations for context-aware and AI-ready fault diagnosis with the Operations Ontology",
     "url": "https://iopscience.iop.org/article/10.1088/1742-6596/3232/1/012005/pdf",
     "label": "Open full text",
