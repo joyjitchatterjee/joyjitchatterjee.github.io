@@ -13,9 +13,14 @@ import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
-from validate import validate_profile,validate_media,validate_showcase,validate_downloads
+from validate import profile_record,validate_profile,validate_media,validate_showcase,validate_downloads
 from refresh_cv import extract,removals,compare
 from build import e
+
+def enterprise_case_record(profile):
+    cases=json.loads((ROOT/'content/showcase.json').read_text())['cases']
+    case=next(item for item in cases if item['id']=='enterprise-ai')
+    return profile_record(profile,case['record'])
 
 class ContentTests(unittest.TestCase):
     def setUp(self):self.profile=json.loads((ROOT/'content/profile.json').read_text())
@@ -71,8 +76,16 @@ class ContentTests(unittest.TestCase):
                     for point in detail['points']:self.assertIn(point,page)
         for name in ['Qatar Airways','Unilever','Barry Callebaut','Brussels Airport Company','Cleveland Clinic Abu Dhabi','Adidas','Co-op','Currys','PPG Industries','Reckitt','Syngenta Group']:
             self.assertIn(name,pages['index.html'])
+    def test_homepage_uses_current_role_and_keeps_career_history(self):
+        homepage=(ROOT/'index.html').read_text()
+        profile_page=(ROOT/'profile.html').read_text()
+        self.assertIn(f'<p class="current-role">{e(self.profile["role"])}<br>',homepage)
+        current, previous=self.profile['experience'][:2]
+        self.assertIn(f'<h3>{e(current["title"])}</h3>',profile_page)
+        self.assertIn(f'<h3>{e(previous["title"])}</h3>',profile_page)
+        self.assertIn('profile.html#experience-lead-data-scientist',homepage)
     def test_empty_detail_group_rejected(self):
-        self.profile['experience'][0]['details'][0]['points']=[]
+        enterprise_case_record(self.profile)['details'][0]['points']=[]
         with self.assertRaisesRegex(ValueError,'Empty detail'):validate_profile(self.profile)
     def test_downloads_validate_against_the_original_pdf(self):
         downloads=json.loads((ROOT/'content/downloads.json').read_text())
@@ -129,12 +142,13 @@ class PipelineTests(unittest.TestCase):
         downloads=(self.root/'content/downloads.json').read_bytes()
         showcase=(self.root/'content/showcase.json').read_bytes()
         media=(self.root/'content/media.json').read_bytes()
-        self.result['profile']['experience'][0]['summary']+=' New delivery responsibilities.'
+        record=enterprise_case_record(self.result['profile'])
+        record['summary']+=' New delivery responsibilities.'
         self.apply()
         self.assertEqual(downloads,(self.root/'content/downloads.json').read_bytes())
         self.assertEqual(showcase,(self.root/'content/showcase.json').read_bytes())
         self.assertEqual(media,(self.root/'content/media.json').read_bytes())
-        self.assertIn('Reconcile content/showcase.json with changed record: Lead Data Scientist',(self.run/'report.md').read_text())
+        self.assertIn(f"Reconcile content/showcase.json with changed record: {record['title']}",(self.run/'report.md').read_text())
         portfolio=''.join((self.root/name).read_text() for name in ['index.html','work.html','recognition.html','speaking.html','research.html'])
         for text in ['ETH Zurich','Aptitude Colloquium','British Data Awards','Low to Grow','Read PDF']:
             self.assertIn(text,portfolio)
@@ -147,7 +161,7 @@ class PipelineTests(unittest.TestCase):
     def test_history_loss_rejected(self):
         self.result['profile']['publications'].pop();self.apply(ok=False)
     def test_cv_import_cannot_silently_summarise_away_work_details(self):
-        self.result['profile']['experience'][0]['details'][0]['points'].pop()
+        enterprise_case_record(self.result['profile'])['details'][0]['points'].pop()
         before=(self.root/'content/profile.json').read_bytes()
         self.apply(ok=False)
         self.assertEqual(before,(self.root/'content/profile.json').read_bytes())

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-13",
   "name": "Dr. Joyjit Chatterjee",
-  "role": "Lead Data Scientist at EPAM Systems",
+  "role": "Data Science Consultant at EPAM Systems",
   "location": "United Kingdom",
   "headline": "Turning AI ambition into enterprise value.",
   "intro": "I connect AI strategy, product development and operational delivery, bringing research, people and technology together to solve enterprise challenges in R&D, manufacturing, supply chains and energy.",
@@ -9,7 +9,7 @@
   "linkedin": "https://www.linkedin.com/in/joyjitchatterjee/",
   "scholar": "https://scholar.google.co.uk/citations?user=kjWYrm4AAAAJ&hl=en",
   "github": "https://github.com/joyjitchatterjee",
-  "about": "I work at the intersection of AI strategy, product development and enterprise operations. As Lead Data Scientist at EPAM Systems, I lead AI/ML engagements, help shape opportunities and delivery teams, and work with senior stakeholders on value, adoption and governance. Previously at Reckitt, I translated research into a production application for product shelf-life prediction and developed analytics for manufacturing and supply operations. My work combines hands-on technical depth with cross-functional delivery, mentoring and industry–academic collaboration. I hold a PhD in Computer Science from the University of Hull and am a Distinguished Visiting Fellow at Loughborough University.",
+  "about": "I work at the intersection of AI strategy, product development and enterprise operations. As a Data Science Consultant in EPAM Systems’ Business Consulting team, I lead AI/ML engagements, help shape opportunities and delivery teams, and work with senior stakeholders on value, adoption and governance. Previously at Reckitt, I translated research into a production application for product shelf-life prediction and developed analytics for manufacturing and supply operations. My work combines hands-on technical depth with cross-functional delivery, mentoring and industry–academic collaboration. I hold a PhD in Computer Science from the University of Hull and am a Distinguished Visiting Fellow at Loughborough University.",
   "focus": [
     "AI strategy & value discovery",
     "AI product development",
@@ -65,10 +65,18 @@
   ],
   "experience": [
     {
+      "title": "Data Science Consultant",
+      "organization": "EPAM Systems, London, UK",
+      "date": "Present",
+      "summary": "Promoted from Lead Data Scientist to Data Science Consultant in EPAM’s Business Consulting team.",
+      "source": "user-epam-promotion-20261213",
+      "details": []
+    },
+    {
       "title": "Lead Data Scientist",
       "organization": "EPAM Systems, London, UK",
-      "date": "Jan 2025 - Present",
-      "summary": "Lead AI/ML consulting and delivery for Fortune 500 and FTSE 250 organisations across R&D, manufacturing, procurement and supply services. Contribute to multi-million-pound engagements across Europe and North America, from use-case discovery, proposals and proof of value to delivery and governance. Help assemble project teams through technical and project interviews, mentor data scientists and senior data scientists, and work with senior leaders and domain experts.",
+      "date": "Jan 2025 – 2026",
+      "summary": "Led AI/ML consulting and delivery for Fortune 500 and FTSE 250 organisations across R&D, manufacturing, procurement and supply services. Contributed to multi-million-pound engagements across Europe and North America, from use-case discovery, proposals and proof of value to delivery and governance. Helped assemble project teams through technical and project interviews, mentored data scientists and senior data scientists, and worked with senior leaders and domain experts.",
       "source": "cv-full-2026",
       "details": [
         {

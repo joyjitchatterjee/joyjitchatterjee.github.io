@@ -607,5 +607,11 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10140602/",
     "accessed": "2026-12-04",
     "notes": "Andrew L. Hufton, No artificial intelligence authors, for now, 14 April 2023, DOI 10.1016/j.patter.2023.100731. The exploring its capabilities hyperlink points to S2666-3899(22)00323-3, the Chatterjee/Dethlefs paper. PII and authors cross-checked against PubMed 36699746. Editorial engagement, not evidence that the paper caused publisher policy."
+  },
+  {
+    "id": "user-epam-promotion-20261213",
+    "label": "EPAM Business Consulting promotion confirmed by Joyjit Chatterjee",
+    "kind": "user-provided confirmation",
+    "accessed": "2026-12-13"
   }
 ]
