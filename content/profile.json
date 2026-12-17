@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "name": "Dr. Joyjit Chatterjee",
   "role": "Data Science Consultant at EPAM Systems",
   "location": "United Kingdom",
@@ -97,6 +97,14 @@
             "Work across strategy and governance, proof of concept, proof of value and end-to-end AI consulting, including GenAI engineering, data analytics and data science."
           ],
           "source": "cv-full-2026"
+        },
+        {
+          "heading": "Product roadmap and backlog",
+          "points": [
+            "Co-owned the Azure DevOps (ADO) backlog for data and AI initiatives, working with product managers and the Scrum Master to turn roadmap priorities into work for the delivery team.",
+            "Worked with senior business stakeholders and IT teams to define requirements and prioritise competing requests."
+          ],
+          "source": "user-epam-product-delivery-20261215"
         },
         {
           "heading": "Teams and knowledge sharing",
