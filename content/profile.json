@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "name": "Dr. Joyjit Chatterjee",
   "role": "Data Science Consultant at EPAM Systems",
   "location": "United Kingdom",
@@ -1281,6 +1281,22 @@
   ],
   "talks": [
     {
+      "title": "Agentic AI in Industry",
+      "venue": "Language and Data Research Group Christmas Workshop, Loughborough University",
+      "date": "7 Dec 2026",
+      "status": "completed",
+      "source": "loughborough-ldr-christmas-workshop-2026",
+      "details": [
+        {
+          "heading": "Talk focus",
+          "points": [
+            "Explored the value and challenges of building agentic AI systems for real-world decision-making, including why agents should make their reasoning and actions traceable."
+          ],
+          "source": "loughborough-ldr-christmas-workshop-2026"
+        }
+      ]
+    },
+    {
       "title": "Can we trust AI?",
       "venue": "Barclays Eagle Labs & Cyber London, London",
       "date": "10 Nov 2026",
@@ -1319,6 +1335,22 @@
       "status": "completed",
       "source": "cv-full-2026",
       "details": []
+    },
+    {
+      "title": "EPAM AI Day with Unomundi",
+      "venue": "EPAM AI Day, London",
+      "date": "Sep 2025",
+      "status": "completed",
+      "source": "epam-ai-day-unomundi",
+      "details": [
+        {
+          "heading": "Panel contribution",
+          "points": [
+            "Joined Sonja Keerl of Unomundi, Matt Bradbeer and Daniel Kranz to discuss simulated empathy in AI experiences for children, culturally diverse learning and the need for ethical safeguards."
+          ],
+          "source": "epam-ai-day-unomundi"
+        }
+      ]
     },
     {
       "title": "GenAI with Knowledge Graphs for Interactive Decision Support in the Wind Industry",

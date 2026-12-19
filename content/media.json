@@ -1,5 +1,47 @@
 [
   {
+    "id": "loughborough-ldr-christmas-workshop-2026",
+    "title": "Agentic AI in Industry",
+    "caption": "Presented at Loughborough University’s Language and Data Research Group Christmas Workshop, exploring where AI agents can support real-world decisions and why their actions need to be traceable. The workshop brought together colleagues in research and industry.",
+    "date": "7 Dec 2026",
+    "image": "assets/images/ldr-christmas-workshop-2026-talk.jpg",
+    "alt": "Joyjit Chatterjee presenting next to a slide about making AI agents show their working at Loughborough University.",
+    "width": 1024,
+    "height": 768,
+    "source_url": "https://www.linkedin.com/posts/joyjitchatterjee_agenticai-artificialintelligence-loughboroughuniversity-ugcPost-7535798769234259968-VXMX/",
+    "source_image_url": "https://media.licdn.com/dms/image/v2/D4E22AQGIWenaYtlsfg/feedshare-image-high-res/B4EaJSJC.rKUAc-/0/1796674433195?e=2147483647&v=beta&t=nXt_ji9sH0tY2kWPHIi7tbSGvxnilkbbRt0zZig193s",
+    "accessed": "2026-12-19",
+    "gallery": true
+  },
+  {
+    "id": "loughborough-ldr-christmas-gathering-2026",
+    "title": "Loughborough LDR Christmas gathering",
+    "caption": "With Language and Data Research Group colleagues at the Christmas gathering after the workshop.",
+    "date": "7 Dec 2026",
+    "image": "assets/images/ldr-christmas-workshop-2026-group.jpg",
+    "alt": "Joyjit and four workshop colleagues gathered around a table at the Loughborough Christmas social.",
+    "width": 800,
+    "height": 600,
+    "source_url": "https://www.linkedin.com/posts/joyjitchatterjee_agenticai-artificialintelligence-loughboroughuniversity-ugcPost-7535798769234259968-VXMX/",
+    "source_image_url": "https://media.licdn.com/dms/image/v2/D4E22AQFIs_e0sii7MQ/feedshare-shrink_800/B4EaJSJDBLKMAg-/0/1796674433451?e=2147483647&v=beta&t=snRjRFCSFpD0SOU5f625gkiLTGuRHxYE_DxTjHrBISU",
+    "accessed": "2026-12-19",
+    "gallery": false
+  },
+  {
+    "id": "epam-ai-day-unomundi",
+    "title": "Designing responsible AI experiences for children",
+    "caption": "Panellist at EPAM AI Day in London with Sonja Keerl of Unomundi, Matt Bradbeer and Daniel Kranz. The panel discussed how AI can simulate empathy to support learning across cultures, and why these experiences need ethical safeguards.",
+    "date": "Sep 2025",
+    "image": "assets/images/epam-ai-day-unomundi.jpg",
+    "alt": "Joyjit Chatterjee, second from left, speaks into a microphone alongside three other panellists at EPAM AI Day in London.",
+    "width": 800,
+    "height": 531,
+    "source_url": "https://www.linkedin.com/posts/joyjitchatterjee_ai-empathy-epam-activity-7378509893475094530-Kjft",
+    "source_image_url": "https://media.licdn.com/dms/image/v2/D5622AQEmEyzs9x94aw/feedshare-shrink_800/B56ZmW7oKwG0Ag-/0/1759173842982?e=2147483647&v=beta&t=sBsbVSqQG88c_RTw1fxioD9sb-DyBylHKfB7exNIDg4",
+    "accessed": "2026-12-19",
+    "gallery": true
+  },
+  {
     "id": "iea-panel-speaking",
     "title": "Speaking on generative AI and wind energy",
     "caption": "Speaking into the microphone during the IEA Wind Task 43 panel in Golden, Colorado, alongside participants from Microsoft, NREL, Siemens and OST. Joyjit is second from left.",
