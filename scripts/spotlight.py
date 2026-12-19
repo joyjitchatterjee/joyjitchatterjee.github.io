@@ -23,6 +23,9 @@ def load_spotlight(profile):
             if key in ref and ref[key] not in media_ids:
                 raise ValueError('Unknown spotlight media')
     if any(id not in media_ids for id in data.get("recent_media", [])):raise ValueError("Unknown recent event media")
+    for lead, supporting in data.get("recent_supporting_media", {}).items():
+        if lead not in data.get("recent_media", []) or supporting not in media_ids or lead == supporting:
+            raise ValueError("Unknown or invalid supporting event media")
     return data
 
 def render_quotes(data):
@@ -78,7 +81,10 @@ def render_recent(data, media):
     cards=''
     for id in data.get('recent_media', []):
         m=media[id]
-        cards+=f'<figure class="recent-event photo-{e(id)}">{image_link(m, "View full photograph ↗")}<figcaption><p class="eyebrow">{e(m["date"])}</p><h3>{e(m["title"])}</h3><p>{e(m["caption"])}</p><a class="text-link" href="{e(m["source_url"])}">Read the full post & see its photographs ↗</a></figcaption></figure>'
+        support_id = data.get('recent_supporting_media', {}).get(id)
+        supporting = image_link(media[support_id], "View gathering photo ↗") if support_id else ''
+        supporting = f'<div class="recent-supporting-photo">{supporting}</div>' if supporting else ''
+        cards+=f'<figure class="recent-event photo-{e(id)}">{image_link(m, "View full photograph ↗")}<figcaption><p class="eyebrow">{e(m["date"])}</p><h3>{e(m["title"])}</h3><p>{e(m["caption"])}</p>{supporting}<a class="text-link" href="{e(m["source_url"])}">Read the full post & see its photographs ↗</a></figcaption></figure>'
     layout = ' single-event' if len(data.get('recent_media', [])) == 1 else ''
     return '<div class="latest-events" id="latest-events"><h3>Recent events, in pictures.</h3><div class="recent-event-grid'+layout+'">'+cards+'</div></div>'
 

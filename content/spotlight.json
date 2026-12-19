@@ -121,10 +121,14 @@
     }
   ],
   "recent_media": [
+    "loughborough-ldr-christmas-workshop-2026",
     "barclays-panel-2026"
   ],
   "enterprise_moment": {
     "media_id": "genesis-procurement-adoption",
     "supporting_media_id": "genesis-procurement-team"
+  },
+  "recent_supporting_media": {
+    "loughborough-ldr-christmas-workshop-2026": "loughborough-ldr-christmas-gathering-2026"
   }
 }
