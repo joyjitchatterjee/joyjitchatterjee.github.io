@@ -635,5 +635,44 @@
     "url": "https://www.linkedin.com/posts/joyjitchatterjee_agenticai-artificialintelligence-loughboroughuniversity-ugcPost-7535798769234259968-VXMX/",
     "published": "2026-12-07",
     "accessed": "2026-12-19"
+  },
+  {
+    "id": "user-linkedin-role-20261219",
+    "kind": "user-provided confirmation",
+    "label": "Joyjit’s December 2026 LinkedIn role details and current CV",
+    "accessed": "2026-12-19",
+    "notes": "Current role and responsibilities, dates, and public client-facing accelerator pitches were provided by Joyjit. No claims of delivered client projects or commercial outcomes from pitches."
+  },
+  {
+    "id": "scholar-20261222",
+    "kind": "public web",
+    "label": "Google Scholar profile: 1,000 citations, h-index 12, i10-index 14, 22 December 2026",
+    "url": "https://scholar.google.com/citations?user=kjWYrm4AAAAJ&hl=en",
+    "accessed": "2026-12-22",
+    "notes": "Joyjit supplied a screenshot of his Google Scholar profile dated 22 December 2026 and publicly shared the milestone on LinkedIn. Two leading paper counts visible: 387 and 210. Direct profile retrieval on 28 December was blocked, so no later numbers or unseen annual counts are inferred."
+  },
+  {
+    "id": "linkedin-scholar-milestone-20261222",
+    "kind": "public web",
+    "label": "Joyjit’s public LinkedIn activity: 1,000 Google Scholar citations",
+    "url": "https://uk.linkedin.com/in/joyjitchatterjee",
+    "accessed": "2026-12-28",
+    "notes": "Publicly indexed full post celebrates 1,000 citations, eight years in applied AI and ongoing research collaboration with Professor Nina Dethlefs. Direct profile retrieval was gated; source is the author’s indexed profile activity."
+  },
+  {
+    "id": "user-citizenship-travel-20261228",
+    "kind": "user-provided confirmation",
+    "label": "Joyjit’s confirmed public-profile wording for citizenship and travel membership",
+    "accessed": "2026-12-28",
+    "notes": "British citizen and United States Global Entry member. No personal identifiers or travel document details retained in the portfolio."
+  },
+  {
+    "id": "research-impact-ksu-reactv-20261222",
+    "kind": "public web",
+    "label": "Kansas State University systematic review of agentic AI in supply chain management",
+    "url": "https://www.mdpi.com/2305-6290/11/1/2",
+    "accessed": "2026-12-28",
+    "published": "2026-12-22",
+    "notes": "Chen, Xiong and Sheu, Logistics 11(1), 2, published 22 December 2026. Appendix A Table A1 row 107, reference 191, includes the ReActV conference paper as one of 122 studies; classifies it under Fulfill with Orchestrate as a secondary process, A1 and HITL. It is inclusion in a systematic evidence map, not independent replication or deployment."
   }
 ]

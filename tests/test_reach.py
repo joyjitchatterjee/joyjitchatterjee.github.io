@@ -10,7 +10,11 @@ from research_reach import load_reach,render_reach
 class ResearchReachTests(unittest.TestCase):
     def test_metrics_keep_platform_date_and_partial_year_context(self):
         data=load_reach();rendered=render_reach(data)
-        self.assertIn('3 November 2026',rendered)
+        self.assertIn('Google Scholar totals observed 22 December 2026',rendered)
+        self.assertIn('Annual chart snapshot: 3 November 2026',rendered)
+        self.assertIn('1,000',rendered)
+        self.assertIn('387 citations · Patterns · 22 December 2026',rendered)
+        self.assertIn('90 citations · Wind Energy · 3 November 2026',rendered)
         self.assertIn('2026 is a partial year',rendered)
         self.assertIn('Google Scholar citations',rendered)
         self.assertIn('ResearchGate reads',rendered)
