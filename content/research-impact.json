@@ -119,6 +119,20 @@
       "publication_title": "This new conversational AI model can be your friend, philosopher, and guide, and even your worst enemy",
       "source": "research-impact-patterns-editorial",
       "verified_on": "2026-12-04"
+    },
+    {
+      "id": "ksu-agentic-ai-review",
+      "organization": "Kansas State University",
+      "context": "United States · December 2026",
+      "category": "Systematic review",
+      "title": "ReActV in a supply chain evidence map",
+      "summary": "A systematic review of 122 studies on agentic AI and decision authority in supply chains includes our ReActV paper as an example of human-in-the-loop decision support for fulfilment.",
+      "source_title": "Agentic AI in Supply Chain Management: A Systematic Review of Applications and Decision Authority Across SCOR Processes",
+      "url": "https://www.mdpi.com/2305-6290/11/1/2",
+      "evidence": "Appendix A, Table A1, row 107 (reference 191) places ReActV within fulfilment, with orchestration as a secondary process, and classifies the human role as human-in-the-loop. The review includes and categorises our research; it does not independently validate our system’s performance or document industrial deployment.",
+      "publication_title": "Structuring the Last Mile with ReActV: Tool-Augmented Delivery Planning with Verification",
+      "source": "research-impact-ksu-reactv-20261222",
+      "verified_on": "2026-12-28"
     }
   ]
 }

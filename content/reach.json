@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-11-03",
+  "as_of": "2026-12-22",
   "scholar": {
     "url": "https://scholar.google.com/citations?user=kjWYrm4AAAAJ&hl=en",
-    "source": "scholar-20261103",
-    "citations": 964,
+    "source": "scholar-20261222",
+    "citations": 1000,
     "h_index": 12,
     "i10_index": 14,
     "years": [
@@ -39,7 +39,9 @@
         "year": 2026,
         "citations": 154
       }
-    ]
+    ],
+    "years_as_of": "2026-11-03",
+    "years_source": "scholar-20261103"
   },
   "researchgate": {
     "url": "https://www.researchgate.net/profile/Joyjit-Chatterjee",
@@ -69,20 +71,26 @@
     {
       "title": "This new conversational AI model can be your friend, philosopher, and guide, and even your worst enemy",
       "url": "https://doi.org/10.1016/j.patter.2022.100676",
-      "citations": 376,
-      "venue": "Patterns"
+      "citations": 387,
+      "venue": "Patterns",
+      "as_of": "2026-12-22",
+      "source": "scholar-20261222"
     },
     {
       "title": "Scientometric review of artificial intelligence for operations & maintenance of wind turbines: The past, present and future",
       "url": "https://doi.org/10.1016/j.rser.2021.111051",
-      "citations": 198,
-      "venue": "Renewable and Sustainable Energy Reviews"
+      "citations": 210,
+      "venue": "Renewable and Sustainable Energy Reviews",
+      "as_of": "2026-12-22",
+      "source": "scholar-20261222"
     },
     {
       "title": "Deep learning with knowledge transfer for explainable anomaly prediction in wind turbines",
       "url": "https://doi.org/10.1002/we.2510",
       "citations": 90,
-      "venue": "Wind Energy"
+      "venue": "Wind Energy",
+      "as_of": "2026-11-03",
+      "source": "scholar-20261103"
     }
   ]
 }
