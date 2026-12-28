@@ -19,7 +19,15 @@ For every requested update:
 4. Reconcile LDR, publisher/DOI records, ResearchGate and Google Scholar. Search for
    independent citations in teaching, doctoral guidance, reviews, new research,
    professional reports and industry discussions. Citation alone is not adoption.
-   Store only PDFs suitable for redistribution and maintain source/licence records.
+   Check the latest totals, h-index, i10-index, annual values and cited-paper counts
+   on the matching live profiles on the update date. Use the most recent verified
+   source, including a same-day screenshot when direct access is blocked. Preserve
+   earlier observation dates for any figures that cannot be verified anew; keep
+   the historical 1,000-citation milestone separate. Do not report stale data as
+   current or use different platforms as substitutes. Only add unusually meaningful
+   independent uses, not every review. Keep borderline examples out of homepage
+   highlights and CVs. Store only PDFs suitable for redistribution and maintain
+   source/licence records.
 5. Check announced events for completion and awards for new outcomes. Preserve
    speaker/panellist/guest/attendee and finalist/winner distinctions. Recognise
    collaboration and senior stakeholder engagement without invented titles.

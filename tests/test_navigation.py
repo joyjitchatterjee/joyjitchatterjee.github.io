@@ -26,7 +26,11 @@ class PortfolioNavigationTests(unittest.TestCase):
         for item in json.loads((ROOT/'content/leadership.json').read_text())['feedback']:
             self.assertIn(item['summary'],home)
         for item in json.loads((ROOT/'content/research-impact.json').read_text())['entries']:
-            self.assertIn(item['summary'],home)
+            if item.get('homepage', True):
+                self.assertIn(item['summary'],home)
+            else:
+                self.assertNotIn(item['summary'],home)
+                self.assertIn(item['summary'],html.unescape((ROOT/'research.html').read_text()))
         for cls in ['book-feature','paper-visual','photo-gallery','credential-grid','appearance-grid','enterprise-stories']:
             self.assertIn('class="'+cls,home)
     def test_new_events_have_original_photos_and_full_post_links(self):

@@ -32,11 +32,13 @@ def load_impact(profile):
     return data
 
 
-def render_impact(data, profile):
+def render_impact(data, profile, homepage=False):
     e = lambda value: html.escape(str(value), quote=True)
     pubs = {x['title']: x for x in profile['publications']}
     cards = []
     for item in data['entries']:
+        if homepage and not item.get('homepage', True):
+            continue
         work = pubs[item['publication_title']]
         cards.append(f'''<article class="research-impact-card" id="impact-{e(item['id'])}">
 <p class="eyebrow">{e(item['category'])}</p><p class="impact-institution">{e(item['organization'])}</p>
@@ -45,9 +47,10 @@ def render_impact(data, profile):
 <details class="impact-evidence"><summary>Context & cited work</summary><p>{e(item['evidence'])}</p>
 <p><strong>Source:</strong> {e(item['source_title'])}</p>
 <p><strong>My co-authored work:</strong> <a href="{e(work['url'])}">{e(work['title'])}</a></p></details></article>''')
+    more = '<p><a class="text-link" href="research.html#research-in-practice">Explore more research impact →</a></p>' if homepage and any(not x.get('homepage', True) for x in data['entries']) else ''
     return f'''<section class="research-impact-stories" id="research-in-practice" aria-labelledby="impact-heading">
 <div class="research-impact-grid"><div class="impact-introduction"><p class="eyebrow">Beyond citation counts</p>
 <h2 id="impact-heading">Where my research<br>has made an impact.</h2>
 <p>From doctoral guidance in Norway to student learning at UCL and inclusive design in Singapore, my co-authored research is finding its way into new settings and conversations.</p>
 <p>These independent references show where the work is being quoted, applied in research methods and discussed across education, industry and responsible AI.</p></div>{''.join(cards)}</div>
-<p class="impact-closing">For me, research impact is also about who engages with an idea, where it travels and the conversations it helps move forward.</p></section>'''
+<p class="impact-closing">For me, research impact is also about who engages with an idea, where it travels and the conversations it helps move forward.</p>{more}</section>'''

@@ -132,7 +132,8 @@
       "evidence": "Appendix A, Table A1, row 107 (reference 191) places ReActV within fulfilment, with orchestration as a secondary process, and classifies the human role as human-in-the-loop. The review includes and categorises our research; it does not independently validate our system’s performance or document industrial deployment.",
       "publication_title": "Structuring the Last Mile with ReActV: Tool-Augmented Delivery Planning with Verification",
       "source": "research-impact-ksu-reactv-20261222",
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-28",
+      "homepage": false
     }
   ]
 }
