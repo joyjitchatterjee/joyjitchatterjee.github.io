@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-28",
   "scholar": {
     "url": "https://scholar.google.com/citations?user=kjWYrm4AAAAJ&hl=en",
-    "source": "scholar-20261222",
-    "citations": 1000,
+    "source": "scholar-20261228",
+    "citations": 1004,
     "h_index": 12,
     "i10_index": 14,
     "years": [
@@ -41,7 +41,12 @@
       }
     ],
     "years_as_of": "2026-11-03",
-    "years_source": "scholar-20261103"
+    "years_source": "scholar-20261103",
+    "milestone": {
+      "citations": 1000,
+      "date": "2026-12-22",
+      "source": "scholar-20261222"
+    }
   },
   "researchgate": {
     "url": "https://www.researchgate.net/profile/Joyjit-Chatterjee",

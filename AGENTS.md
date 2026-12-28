@@ -159,8 +159,13 @@ without JavaScript. Do not load third-party players before the visitor activates
 one. Preserve keyboard focus and unload players when the dialog closes.
 
 `content/reach.json` stores dated Google Scholar and ResearchGate snapshots plus
-approved video references. Preserve it during CV imports. Only refresh metrics
-from the matching public profile; retain the observation date and platform label,
+approved video references. Preserve it during CV imports. Check the matching live Google Scholar profile and ResearchGate at every refresh;
+use the newest verified figures available, with each actual observation date.
+Accept a same-day user-provided profile capture when direct access is blocked.
+Never relabel older figures as current, estimate an unreadable chart, or conflate
+a historical citation milestone with the current total. If direct Scholar access
+is unavailable, disclose that gap and retain the last verified figures until
+new evidence is supplied. Retain the observation date and platform label,
 keep the current year's chart marked partial, and never add citation totals from
 different services. ResearchGate reads are interactions, not unique readers.
 
@@ -274,7 +279,11 @@ verification. This is part of requested refreshes, not a scheduled background jo
 
 `content/research-impact.json` contains the independently sourced impact examples,
 with exact publication references, evidence context and source registry IDs. It is
-curated outside CV imports and rendered in full on both the homepage and research.html.
+curated outside CV imports and rendered in full on research.html. The homepage
+shows the existing full visual sections but only selected impact entries; entries
+with homepage:false remain available on the detailed research page. Prioritise
+distinctive independent use, institutional guidance, teaching, policy, adoption
+and recognition rather than accumulating ordinary citing reviews.
 Keep all examples readable by default, with optional supporting context and links
 to both the independent source and original co-authored paper. Reconcile exact
 publication titles if the profile changes. Read `docs/research-impact-audit-2026-11-08.md`
