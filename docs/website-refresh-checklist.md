@@ -51,7 +51,7 @@ For every requested update:
    browser QA when available, and state when unavailable. Publish and verify the
    actual live release when authorised, as in this ongoing website task.
 
-This is a workflow triggered by update requests, not an automatic scheduled job.
+For a targeted recognition-watch update authorised by Joyjit on 29 December 2026, review the current portfolio for duplicates, verify the specific independent source and context, attempt current metrics, document the limited scope, build, test and verify the live changes. Do not imply that a targeted update is a full website audit.
 
 
 The December 2026 enterprise go-live feature is selected through

@@ -275,7 +275,7 @@ Distinguish quotation, methodological use, review inclusion and workshop discuss
 retain the scope and observation date for bibliometric rankings. Do not imply a
 publisher is the research institution. Do not infer conference attendance from a
 paper mention. Record inaccessible sources and uncertainty rather than inventing
-verification. This is part of requested refreshes, not a scheduled background job.
+verification. This is part of requested full refreshes. As requested on 29 December 2026, independently verified recognition discovered by the recognition watch may also trigger a narrow, source-linked update to the appropriate portfolio section. Apply the same evidence, metrics, and publication checks; do not turn ordinary citations into claims of impact or clutter the homepage.
 
 `content/research-impact.json` contains the independently sourced impact examples,
 with exact publication references, evidence context and source registry IDs. It is
