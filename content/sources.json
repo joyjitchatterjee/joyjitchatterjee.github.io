@@ -682,5 +682,39 @@
     "url": "https://scholar.google.com/citations?user=kjWYrm4AAAAJ&hl=en",
     "accessed": "2026-12-28",
     "notes": "Joyjit supplied a photograph of the live Google Scholar profile showing all-time metrics 1,004, 12, 14 and 964 citations since 2021. The photograph remains private; annual exact values and the three most-cited papers were not shown. Previous dated observations are retained for those figures."
+  },
+  {
+    "id": "conversation-ai-equity-20220413",
+    "kind": "public web",
+    "label": "The Conversation article on equitable access to AI, by Joyjit Chatterjee and Nina Dethlefs",
+    "url": "https://theconversation.com/developing-countries-are-being-left-behind-in-the-ai-race-and-thats-a-problem-for-all-of-us-180218",
+    "published": "2022-04-13",
+    "accessed": "2026-12-29",
+    "notes": "Publisher indexed article confirms both authors and publication date."
+  },
+  {
+    "id": "research-impact-gcdc-2024-ai-equity",
+    "kind": "public web",
+    "label": "Global Classrooms DC spring 2024 Model UN guide on AI and intellectual property",
+    "url": "https://www.unanca.org/images/GCDC_2024_WIPO_AI_IP_Rights_BG.docx.pdf#page=8",
+    "accessed": "2026-12-29",
+    "notes": "Printed page 7, PDF page 8, footnote 49 cites Chatterjee and Dethlefs (2022) alongside a WIPO discussion. Published for an educational simulation, not authored by WIPO or US State Department."
+  },
+  {
+    "id": "gcdc-conference-recap-20240520",
+    "kind": "public web",
+    "label": "Global Classrooms DC organiser report on the 29 April 2024 conference",
+    "url": "https://www.unanca.org/our-impact/news/gcdc-spring-2024",
+    "published": "2024-05-20",
+    "accessed": "2026-12-29",
+    "notes": "Organiser confirms US Department of State venue and more than 500 middle and high school students across the full conference; no count for users of the cited guide."
+  },
+  {
+    "id": "researchgate-20261229",
+    "kind": "public web",
+    "label": "ResearchGate profile: 40,316 reads, 29 December 2026",
+    "url": "https://www.researchgate.net/profile/Joyjit-Chatterjee",
+    "accessed": "2026-12-29",
+    "notes": "Live public profile returned 40,316 reads in publicProfileStatsReads. Reads are interactions, not unique people."
   }
 ]
