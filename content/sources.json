@@ -722,5 +722,11 @@
     "kind": "user clarification",
     "label": "User confirmed that the GenAI negotiation intelligence platform achieved actual savings equivalent to 2% of annual procurement spend, superseding the previous evaluation-only account.",
     "accessed": "2026-12-29"
+  },
+  {
+    "id": "user-global-rollout-20261229",
+    "kind": "user clarification",
+    "label": "The procurement and R&D AI products served global teams; rollout events in the UK and Amsterdam did not limit the product reach.",
+    "accessed": "2026-12-29"
   }
 ]

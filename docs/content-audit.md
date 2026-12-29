@@ -1,3 +1,7 @@
+# Global rollout clarification, 29 December 2026
+
+Updated the procurement project to distinguish global rollout from in-person launch events in the UK and Amsterdam. Existing engagement geography and independent source descriptions are retained.
+
 # Procurement savings clarification, 29 December 2026
 
 The user confirmed the 2% annual procurement-spend savings were realised, not merely evaluated potential. Updated the anonymous case study, impact metric and project record accordingly. This supersedes the evaluation-only description below; other potential benefits remain unchanged.
