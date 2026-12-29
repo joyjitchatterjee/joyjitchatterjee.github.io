@@ -1,3 +1,7 @@
+# Procurement savings clarification, 29 December 2026
+
+The user confirmed the 2% annual procurement-spend savings were realised, not merely evaluated potential. Updated the anonymous case study, impact metric and project record accordingly. This supersedes the evaluation-only description below; other potential benefits remain unchanged.
+
 # Visual portfolio and public-source audit, 3 November 2026
 
 - Searched public web results, LinkedIn posts, Bluesky, Google Scholar,
