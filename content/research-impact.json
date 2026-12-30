@@ -82,6 +82,21 @@
       "source": "research-impact-frontiers"
     },
     {
+      "id": "cambridge-maintenance",
+      "organization": "University of Cambridge",
+      "context": "United Kingdom · 2026",
+      "category": "Industrial maintenance",
+      "title": "Knowledge graphs for maintenance decisions",
+      "summary": "A Cambridge engineering review of 76 studies compares our wind-turbine question-answering approach with other methods for identifying maintenance actions.",
+      "source_title": "Knowledge graphs for operational decision-making in industrial maintenance: A systematic review",
+      "url": "https://www.repository.cam.ac.uk/handle/1810/395150",
+      "evidence": "Section 4.2 and Table 6 discuss our 2022 IEEE Access paper. The review identifies the ability to retrieve relevant actions for known faults, while noting that the approach does not accommodate resource constraints or unfamiliar faults. This is independent scholarly analysis, not evidence of adoption or an external performance test.",
+      "publication_title": "Automated Question-Answering for Interactive Decision Support in Operations & Maintenance of Wind Turbines",
+      "source": "research-impact-cambridge-maintenance-20261230",
+      "verified_on": "2026-12-30",
+      "homepage": false
+    },
+    {
       "id": "jmir",
       "organization": "JMIR AI",
       "context": "International · 2025",
