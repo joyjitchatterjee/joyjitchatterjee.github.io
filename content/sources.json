@@ -728,5 +728,14 @@
     "kind": "user clarification",
     "label": "The procurement and R&D AI products served global teams; rollout events in the UK and Amsterdam did not limit the product reach.",
     "accessed": "2026-12-29"
+  },
+  {
+    "id": "research-impact-cambridge-maintenance-20261230",
+    "kind": "public web",
+    "label": "University of Cambridge systematic review (Section 4.2 and Table 6)",
+    "url": "https://www.repository.cam.ac.uk/handle/1810/395150",
+    "published": "2025-11-04",
+    "accessed": "2026-12-30",
+    "notes": "2026 journal issue; comparative analysis of maintenance action identification, including known-fault retrieval and resource constraints. Not adoption or external performance validation."
   }
 ]
