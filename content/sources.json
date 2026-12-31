@@ -751,5 +751,13 @@
     "url": "https://api.openalex.org/works/W4315874291",
     "accessed": "2026-12-31",
     "notes": "DOI: 10.1016/j.patter.2022.100676. OpenAlex API confirmed is_in_top_1_percent=true; work-level only. Public work record: https://openalex.org/W4315874291. Methodology: https://help.openalex.org/data/works/attributes/ (same year, work type, subfield; four-year citation window)."
+  },
+  {
+    "id": "research-impact-cymer-patent-20261231",
+    "kind": "public web",
+    "label": "Cymer international patent application WO2026003632A1, examiner-cited IEEE paper",
+    "url": "https://patents.google.com/patent/WO2026003632A1/en",
+    "accessed": "2026-12-31",
+    "notes": "Google Patents indexes the WIPO publication dated 2 January 2026. Non-Patent Citations lists XP033831184 (DOI 10.1109/IJCNN48605.2020.9206839), marked cited by examiner. Cymer describes its ASML relationship at https://www.cymer.com/. Hull publication record: https://hull-repository.worktribe.com/output/3655240. No claim of adoption, endorsement or inventorship."
   }
 ]
