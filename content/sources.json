@@ -743,5 +743,13 @@
     "kind": "public web",
     "label": "Amity University granted patents, Indian Patent No. 534082",
     "url": "https://www.amity.edu/noida/ditt/granted-patents.aspx"
+  },
+  {
+    "id": "research-impact-openalex-patterns-20261231",
+    "kind": "public web",
+    "label": "OpenAlex normalized citation rank for Patterns article W4315874291",
+    "url": "https://openalex.org/W4315874291",
+    "accessed": "2026-12-31",
+    "notes": "DOI: 10.1016/j.patter.2022.100676. OpenAlex normalized percentile 0.99840837, Top 1%; work-level only. Methodology: https://help.openalex.org/data/works/attributes/ (same year, work type, subfield; four-year citation window)."
   }
 ]
