@@ -748,8 +748,8 @@
     "id": "research-impact-openalex-patterns-20261231",
     "kind": "public web",
     "label": "OpenAlex normalized citation rank for Patterns article W4315874291",
-    "url": "https://openalex.org/W4315874291",
+    "url": "https://api.openalex.org/works/W4315874291",
     "accessed": "2026-12-31",
-    "notes": "DOI: 10.1016/j.patter.2022.100676. OpenAlex normalized percentile 0.99840837, Top 1%; work-level only. Methodology: https://help.openalex.org/data/works/attributes/ (same year, work type, subfield; four-year citation window)."
+    "notes": "DOI: 10.1016/j.patter.2022.100676. OpenAlex API confirmed is_in_top_1_percent=true; work-level only. Public work record: https://openalex.org/W4315874291. Methodology: https://help.openalex.org/data/works/attributes/ (same year, work type, subfield; four-year citation window)."
   }
 ]
