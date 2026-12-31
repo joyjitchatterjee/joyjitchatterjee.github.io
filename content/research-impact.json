@@ -166,6 +166,21 @@
       "homepage": false
     },
     {
+      "id": "cymer-semiconductor-patent-citation",
+      "organization": "Cymer · ASML group",
+      "context": "International patent application · 2 January 2026",
+      "category": "Patent examination",
+      "title": "Wind energy research cited in semiconductor patent application",
+      "summary": "The international patent application WO2026003632A1 by Cymer, a business within the ASML group, lists our 2020 IEEE IJCNN paper on transformer-based wind turbine maintenance as an examiner-cited reference.",
+      "source_title": "WO2026003632A1: Light source system status tracking and maintenance",
+      "url": "https://patents.google.com/patent/WO2026003632A1/en",
+      "evidence": "The published application concerns data-to-text generation for status reporting and maintenance of lithography light sources. In the Non-Patent Citations section, our paper is listed with DOI 10.1109/IJCNN48605.2020.9206839 and reference XP033831184; the asterisk is identified as an examiner citation. This documents a cross-industry prior-art reference, not evidence of commercial adoption, endorsement or inventorship.",
+      "publication_title": "A Dual Transformer Model for Intelligent Decision Support for Maintenance of Wind Turbines",
+      "source": "research-impact-cymer-patent-20261231",
+      "verified_on": "2026-12-31",
+      "homepage": false
+    },
+    {
       "id": "ksu-agentic-ai-review",
       "organization": "Kansas State University",
       "context": "United States · December 2026",
