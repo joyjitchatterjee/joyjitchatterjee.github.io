@@ -737,5 +737,11 @@
     "published": "2025-11-04",
     "accessed": "2026-12-30",
     "notes": "2026 journal issue; comparative analysis of maintenance action identification, including known-fault retrieval and resource constraints. Not adoption or external performance validation."
+  },
+  {
+    "id": "amity-indian-patent-534082",
+    "kind": "public web",
+    "label": "Amity University granted patents, Indian Patent No. 534082",
+    "url": "https://www.amity.edu/noida/ditt/granted-patents.aspx"
   }
 ]

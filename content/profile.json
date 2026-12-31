@@ -2089,15 +2089,24 @@
     },
     {
       "id": "patents",
-      "title": "Patent applications",
+      "title": "Patents and patent applications",
       "items": [
         {
-          "title": "Automatic cooling system-based rabbit hutch",
+          "title": "Automatic cooling system based rabbit hutch",
           "organization": "Indian Patent Office",
-          "date": "2018",
-          "summary": "Complete specifications filed. Thakur, A., Aggarwal, P. and Chatterjee, J. (2018) Indian Patent Office - Application No. 201811028105",
-          "source": "cv-full-2026",
-          "details": []
+          "date": "22 Apr 2024",
+          "summary": "Granted Indian Patent No. 534082. Joyjit Chatterjee is named as a co-inventor with Anita Thakur and Prakriti Aggarwal. The patent was granted to Amity University.",
+          "source": "amity-indian-patent-534082",
+          "details": [
+            {
+              "heading": "Filing and grant",
+              "points": [
+                "Indian Patent Office application No. 201811028105, filed 26 July 2018.",
+                "Patent No. 534082 was granted on 22 April 2024."
+              ],
+              "source": "amity-indian-patent-534082"
+            }
+          ]
         },
         {
           "title": "An intelligent emergency trigger bracelet for alcohol and drug induced people",
